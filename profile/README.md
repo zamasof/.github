@@ -1,10 +1,10 @@
-# Zamasof
+# ZAMA Softwares
 
-**[Zamasof](https://zamasof.com)** conçoit des plateformes et applications web pour Haïti et la diaspora — éducation, commerce, livres, gestion d'entreprise et outils numériques en créole haïtien et en français.
+**[ZAMA Softwares](https://zamasof.com)** conçoit des plateformes et applications web pour Haïti et la diaspora — éducation, commerce, livres, gestion d'entreprise et outils numériques en créole haïtien et en français.
 
 ## 🌐 Nos plateformes
 
-- **[Zamasof](https://zamasof.com)** — portail principal
+- **[ZAMA Softwares](https://zamasof.com)** — portail principal
 - **[PaleTek](https://paletek.zamasof.com)** — apprendre et pratiquer les langues
 - **[LivMwen](https://livmwen.zamasof.com)** — livres et lecture en ligne
 - **[AchteM](https://achtem.zamasof.com)** — commerce en ligne
